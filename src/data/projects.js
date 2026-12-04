@@ -12,6 +12,18 @@ export const projects = [
     featured: true,
   },
   {
+    title: 'KitClose',
+    label: 'Full-Stack SaaS / Rental Operations',
+    description:
+      'A rental-kit operations workspace for shared inventory, equipment checkouts, component-level returns, damage quarantine, repair approvals, and auditable stock corrections. Built with tenant-isolated PostgreSQL data and owner authentication.',
+    image: `${import.meta.env.BASE_URL}kitclose-preview.svg`,
+    imageAlt: 'Illustrative KitClose rental inventory dashboard with sample data',
+    previewLabel: 'KitClose · illustrative preview',
+    stack: ['React', 'TypeScript', 'Neon PostgreSQL', 'Vite', 'Auth'],
+    status: 'In development',
+    accessNote: 'Private source · Public demo not released',
+  },
+  {
     title: 'Please & Thank You',
     label: 'Full Stack / Multiplayer Game',
     description:
