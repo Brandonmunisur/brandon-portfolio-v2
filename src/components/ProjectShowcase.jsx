@@ -32,7 +32,7 @@ export default function ProjectShowcase() {
         <div className="showcase-image-wrap">
           <img
             src={project.image}
-            alt={project.title}
+            alt={project.imageAlt || project.title}
             className="showcase-image"
           />
 
@@ -49,6 +49,7 @@ export default function ProjectShowcase() {
           <p>{project.label}</p>
 
           <h3>{project.title}</h3>
+          {project.status && <span className="showcase-development-status">{project.status} · Private preview</span>}
 
           <div className="showcase-stack">
             {project.stack.slice(0, 4).map((tech) => (
