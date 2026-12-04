@@ -668,3 +668,42 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .project-fit-contain:hover .project-media > img {
   transform: scale(1.01);
 }
+
+
+/* Private projects need an honest status, not broken public GitHub/demo links. */
+.project-development-status,
+.showcase-development-status {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  gap: 7px;
+  border: 1px solid rgba(98, 231, 215, .26);
+  border-radius: 999px;
+  background: rgba(98, 231, 215, .085);
+  color: #9ff3e6;
+  font: 700 10px 'DM Mono', monospace;
+  letter-spacing: .03em;
+  padding: 7px 10px;
+}
+.project-development-status { margin: 1px 0 13px; }
+.showcase-development-status { margin: 1px 0 12px; }
+.project-development-status::before,
+.showcase-development-status::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cyan);
+}
+.project-access-note {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  color: #aebdd0;
+  font: 600 11px 'Manrope', sans-serif;
+  line-height: 1.45;
+}
+@media (max-width: 680px) {
+  .project-development-status, .showcase-development-status { font-size: 9px; }
+  .project-access-note { font-size: 11px; }
+}
