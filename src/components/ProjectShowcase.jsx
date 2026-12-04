@@ -16,7 +16,7 @@ export default function ProjectShowcase() {
 
   return (
     <div className="project-showcase">
-      <div className="showcase-card" key={project.title}>
+      <div className={`showcase-card ${project.theme === 'sunset' ? 'showcase-sunset' : ''}`} key={project.title}>
         <div className="showcase-browser">
           <div className="browser-dots">
             <span />

@@ -36,6 +36,8 @@ export const projects = [
   {
     title: 'Application Tracker',
     label: 'Productivity / React',
+    theme: 'sunset',
+    imageAlt: 'Stylised Application Tracker dashboard in terracotta and amber',
     description:
       'A job-application workspace for tracking roles, interview stages, recruiter details and follow-up dates in one focused interface.',
     image:
