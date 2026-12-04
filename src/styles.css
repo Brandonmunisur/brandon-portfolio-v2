@@ -707,3 +707,25 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
   .project-development-status, .showcase-development-status { font-size: 9px; }
   .project-access-note { font-size: 11px; }
 }
+
+
+/* CareerBoard / Application Tracker: distinctive warm palette beside KitClose's cool-blue UI. */
+.project-card-sunset .project-media { background: #241818; }
+.project-card-sunset .project-label { color: #ffbc8d !important; }
+.project-card-sunset::before {
+  background: radial-gradient(at var(--mx) var(--my), rgba(235, 135, 84, .15), transparent 33%);
+}
+.project-card-sunset:hover {
+  border-color: rgba(229, 137, 85, .47);
+  box-shadow: 0 30px 80px rgba(39, 17, 12, .28);
+}
+.project-card-sunset .project-actions a:first-child {
+  background: rgba(214, 106, 65, .09);
+  border-color: rgba(232, 148, 92, .3);
+}
+.project-card-sunset .project-actions a:hover {
+  border-color: rgba(238, 156, 103, .6);
+}
+.showcase-sunset { border-color: rgba(231, 133, 80, .34); }
+.showcase-sunset .showcase-info p { color: #ffc199; }
+.showcase-sunset .showcase-stack span { border-color: rgba(231, 133, 80, .26); }
