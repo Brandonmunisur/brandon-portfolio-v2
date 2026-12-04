@@ -29,6 +29,29 @@ export default function About() {
           ))}
         </div>
       </div>
+      <div className="education-panel" id="education" aria-labelledby="education-title">
+        <div className="education-intro">
+          <p className="eyebrow">Education &amp; continued learning</p>
+          <h3 id="education-title">A foundation in computer science, with room to keep learning.</h3>
+        </div>
+        <div className="education-items">
+          <div className="education-item">
+            <span>01 / University of South Africa</span>
+            <h4>Bachelor of Science — Computer Science and Mathematics</h4>
+            <p>2020–2023</p>
+          </div>
+          <div className="education-item">
+            <span>02 / freeCodeCamp</span>
+            <h4>JavaScript Algorithms and Data Structures</h4>
+            <p>Coursework · 2023–2024</p>
+          </div>
+          <div className="education-item">
+            <span>03 / Google</span>
+            <h4>Artificial Intelligence Courses</h4>
+            <p>Completed online AI coursework · Additional learning</p>
+          </div>
+        </div>
+      </div>
     </section>
   )
 }
