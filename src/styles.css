@@ -249,6 +249,35 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .capability h3 { margin:0 0 6px; font-size:15px; letter-spacing:-.015em; }
 .capability p { margin:0; color:#7f8b9d; font-size:11px; line-height:1.65; }
 
+/* Education: describe Google AI learning as coursework, not a formal degree or credential. */
+.education-panel {
+  display: grid;
+  grid-template-columns: minmax(220px, .75fr) minmax(0, 1.25fr);
+  gap: clamp(24px, 5vw, 72px);
+  margin-top: 54px;
+  padding: 32px clamp(20px, 3vw, 38px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: linear-gradient(140deg, rgba(140,124,255,.055), rgba(98,231,215,.022));
+  scroll-margin-top: 110px;
+}
+.education-intro h3 {
+  max-width: 360px;
+  margin: 0;
+  font-size: clamp(21px, 2.4vw, 29px);
+  line-height: 1.3;
+  letter-spacing: -.035em;
+}
+.education-items { display: grid; gap: 17px; }
+.education-item { padding-bottom: 17px; border-bottom: 1px solid var(--line); }
+.education-item:last-child { border: 0; padding-bottom: 0; }
+.education-item > span { color: var(--cyan); font: 500 10px 'DM Mono', monospace; letter-spacing: .025em; }
+.education-item h4 { margin: 8px 0 5px; font-size: 15px; font-weight: 700; line-height: 1.5; }
+.education-item p { margin: 0; color: #95a0b1; font-size: 12px; line-height: 1.55; }
+@media (max-width: 760px) {
+  .education-panel { grid-template-columns: 1fr; margin-top: 35px; padding: 24px 20px; }
+}
+
 /* Contact */
 .contact-section { position:relative; overflow:hidden; margin-top:130px; margin-bottom:72px; padding:64px; border:1px solid rgba(140,124,255,.22); border-radius:30px; background:
   linear-gradient(125deg,rgba(140,124,255,.12),rgba(98,231,215,.045) 63%,rgba(255,255,255,.025));
